@@ -15,7 +15,7 @@ load_dotenv()
 API_URL = 'https://www.calltimepanel.com/smsreport/'
 API_TOKEN = '2_40f96ag32H7NzcxMQoy5bn3e8297'
 BOT_TOKEN = '8683386539:AAGzoBRUDHMudIQp19TnvFVIBJw544j5PZM'
-TARGET_CHAT = '-1003958698384'
+TARGET_CHAT = '-1003953016089'
 DELETE_AFTER_SECONDS = 300
 
 bot = Bot(token=BOT_TOKEN)
@@ -598,7 +598,7 @@ async def dispatch_update(service, phone, msg, timestamp, country_name, country_
             InlineKeyboardButton(text="Channel", style="primary", url="https://t.me/Team_X_Run", icon_custom_emoji_id=CUSTOM_EMOJI["📢"]),
             InlineKeyboardButton(text="OTP", style="success", copy_text=CopyTextButton(text=code), icon_custom_emoji_id=CUSTOM_EMOJI["🔑"])
         ],
-        [InlineKeyboardButton(text="Number Bot", style="danger", url="https://t.me/Number_HubXBot", icon_custom_emoji_id=CUSTOM_EMOJI["🤖"])]
+        [InlineKeyboardButton(text="Number Bot", style="danger", url="https://t.me/Prime_Number_XBot", icon_custom_emoji_id=CUSTOM_EMOJI["🤖"])]
     ]
     reply_markup = InlineKeyboardMarkup(keyboard)
     
@@ -634,7 +634,7 @@ async def send_random_startup_otp():
             InlineKeyboardButton(text="Channel", style="primary", url="https://t.me/Team_X_Run", icon_custom_emoji_id=CUSTOM_EMOJI["📢"]),
             InlineKeyboardButton(text="OTP", style="success", copy_text=CopyTextButton(text=random_code), icon_custom_emoji_id=CUSTOM_EMOJI["🔑"])
         ],
-        [InlineKeyboardButton(text="Number Bot", style="danger", url="https://t.me/Number_HubXBot", icon_custom_emoji_id=CUSTOM_EMOJI["🤖"])]
+        [InlineKeyboardButton(text="Number Bot", style="danger", url="https://t.me/Prime_Number_XBot", icon_custom_emoji_id=CUSTOM_EMOJI["🤖"])]
     ]
     reply_markup = InlineKeyboardMarkup(keyboard)
     
